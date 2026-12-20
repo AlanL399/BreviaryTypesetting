@@ -47,7 +47,9 @@ To compile:
 Contributions are welcome! If you’d like to contribute by proofreading, suggesting ideas, or enhancing  the LaTeX layout, please open a pull request or reach out through GitHub.
 
 ### License
-This project is licensed under the **[Creative Commons Attribution-ShareAlike (CC BY-SA)](https://creativecommons.org/licenses/by-sa/4.0/)**. You are free to share, adapt, and build upon the work as long as appropriate credit is given, and any derivative works are licensed under the same terms.
+This project is licensed under the **[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)**. You are free to share, adapt, and build upon the work as long as appropriate credit is given, and any derivative works are licensed under the same terms.
+
+*This project was previously released under CC BY-SA 4.0 (as seen in the printed editions of Humbert). As of December 19th, 2026, the code is now available under CC BY 4.0.*
 
 ### Acknowledgments
 Special thanks to:
